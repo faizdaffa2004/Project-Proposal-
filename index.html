@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATELIER | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">ATELIER.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-button" onclick="showCart()">
+                Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">NEW COLLECTION 2026</p>
+            <h1>Style That<br>Defines You.</h1>
+            <p>Discover timeless fashion and everyday essentials.</p>
+            <a href="#products" class="btn">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-heading">
+            <p class="subtitle">OUR COLLECTION</p>
+            <h2>Featured Products</h2>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="active" onclick="filterProducts('all', this)">All</button>
+            <button onclick="filterProducts('men', this)">Men</button>
+            <button onclick="filterProducts('women', this)">Women</button>
+            <button onclick="filterProducts('accessories', this)">Accessories</button>
+        </div>
+
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div>
+            <p class="subtitle">ABOUT ATELIER</p>
+            <h2>Fashion Made Simple.</h2>
+            <p>
+                ATELIER is a modern fashion store offering stylish,
+                comfortable, and affordable clothing for everyday wear.
+                Our goal is to make choosing and wearing great pieces effortless.
+            </p>
+            <div class="about-highlights">
+                <div>
+                    <strong>Timeless Cuts</strong>
+                    <span>Easy-to-style staples</span>
+                </div>
+                <div>
+                    <strong>Everyday Comfort</strong>
+                    <span>Breathable fabrics</span>
+                </div>
+                <div>
+                    <strong>Honest Pricing</strong>
+                    <span>Quality without markups</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <p class="subtitle">GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+        <p>Email: faizdaffa282004@gmail.com</p>
+        <p>Phone / WhatsApp: +62 812-3456-7890</p>
+        <p>Hours: Mon–Sat, 09:00 – 20:00 WIB</p>
+
+        <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                Instagram
+            </a>
+
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                </svg>
+                TikTok
+            </a>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cart-modal">
+        <div class="modal-content">
+            <button class="close" onclick="closeCart()">×</button>
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <h3 id="cart-total">Total: Rp0</h3>
+            <button class="btn" onclick="checkout()">CHECKOUT</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h2>ATELIER.</h2>
+        <p>© 2026 ATELIER Fashion Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
